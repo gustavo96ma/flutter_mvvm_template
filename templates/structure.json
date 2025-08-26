@@ -1,0 +1,7 @@
+[
+    "lib/viewmodels",
+    "lib/views",
+    "lib/models",
+    "lib/services",
+    "lib/widgets"
+]
